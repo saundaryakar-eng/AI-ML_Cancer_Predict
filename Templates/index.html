@@ -1,0 +1,150 @@
+<html>
+    <head>
+        <title>Cancer_Detection</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    </head>
+    <body class="container">
+        <div class="text center">
+            <h1> Predict Cancer </h1>
+        </div>
+        {% if prediction %}
+            <div>
+                <h3> Predicted Result of Cancer_Detection is : {{ prediction }}</h3>
+            </div>
+        {% endif %}
+        <div>
+
+        </div>
+        <div class="my-3">
+            <form method="post">
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Radius</label>
+                    <input type="decimal" name="radius_mean" class="form-control" id="radius_mean" placeholder="Enter the Mean Radius"> 
+                </div>
+                <div  class="mb-3">
+                    <label for="id" class="form-label">Mean Texture</label>
+                    <input type="decimal" name="texture_mean" class="form-control" id="texture_mean" placeholder="Enter the Mean Texture"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Perimeter</label>
+                    <input type="decimal" name="perimeter_mean" class="form-control" id="perimeter_mean" placeholder="Enter the Mean Perimeter"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Area</label>
+                    <input type="decimal" name="area_mean" class="form-control" id="area_mean" placeholder="Enter the Mean Area">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Smoothness</label>
+                    <input type="decimal" name="smoothness_mean" class="form-control" id="smoothness_mean" placeholder="Enter the Mean Smoothness"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Compactness</label>
+                    <input type="decimal" name="compactness_mean" class="form-control" id="compactness_mean" placeholder="Enter the Mean Compactness"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Concavity</label>
+                    <input type="decimal" name="concavity_mean" class="form-control" id="concavity_mean" placeholder="Enter the Mean Concavity">
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Concave Points</label>
+                    <input type="decimal" name="concave points_mean" class="form-control" id="concave points_mean" placeholder="Enter the Mean Concave Points">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Symmetry</label>
+                    <input type="decimal" name="symmetry_mean" class="form-control" id="symmetry_mean" placeholder="Enter the Mean Symmetry">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Mean Fractal Dimension</label>
+                    <input type="decimal" name="fractal_dimension_mean" class="form-control" id="fractal_dimension_mean" placeholder="Enter the Mean Fractal Dimension">     
+                </div>
+
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Radius</label>
+                    <input type="decimal" name="radius_se" class="form-control" id="radius_se" placeholder="Enter the SE Radius"> 
+                </div>
+                <div  class="mb-3">
+                    <label for="id" class="form-label">SE Texture</label>
+                    <input type="decimal" name="texture_se" class="form-control" id="texture_se" placeholder="Enter the SE Texture"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Perimeter</label>
+                    <input type="decimal" name="perimeter_se" class="form-control" id="perimeter_se" placeholder="Enter the SE Perimeter"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Area</label>
+                    <input type="decimal" name="area_se" class="form-control" id="area_se" placeholder="Enter the SE Area">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Smoothness</label>
+                    <input type="decimal" name="smoothness_se" class="form-control" id="smoothness_se" placeholder="Enter the SE Smoothness"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Compactness</label>
+                    <input type="decimal" name="compactness_se" class="form-control" id="compactness_se" placeholder="Enter the SE Compactness"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Concavity</label>
+                    <input type="decimal" name="concavity_se" class="form-control" id="concavity_se" placeholder="Enter the SE Concavity">
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Concave Points</label>
+                    <input type="decimal" name="concave_points_se" class="form-control" id="concave_points_se" placeholder="Enter the SE Concave Points">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Symmetry</label>
+                    <input type="decimal" name="symmetry_se" class="form-control" id="symmetry_se" placeholder="Enter the SE Symmetry">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">SE Fractal Dimension</label>
+                    <input type="decimal" name="fractal_dimension_se" class="form-control" id="fractal_dimension_se" placeholder="Enter the SE Fractal Dimension">     
+                </div>
+
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Radius</label>
+                    <input type="decimal" name="radius_worst" class="form-control" id="radius_worst" placeholder="Enter the Worst Radius"> 
+                </div>
+                <div  class="mb-3">
+                    <label for="id" class="form-label">Worst Texture</label>
+                    <input type="decimal" name="texture_worst" class="form-control" id="texture_worst" placeholder="Enter the Worst Texture"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Perimeter</label>
+                    <input type="decimal" name="perimeter_worst" class="form-control" id="perimeter_worst" placeholder="Enter the Worst Perimeter"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Area</label>
+                    <input type="decimal" name="area_worst" class="form-control" id="area_worst" placeholder="Enter the Worst Area">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Smoothness</label>
+                    <input type="decimal" name="smoothness_worst" class="form-control" id="smoothness_worst" placeholder="Enter the Worst Smoothness"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Compactness</label>
+                    <input type="decimal" name="compactness_worst" class="form-control" id="compactness_worst" placeholder="Enter the Worst Compactness"> 
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Concavity</label>
+                    <input type="decimal" name="concavity_worst" class="form-control" id="concavity_worst" placeholder="Enter the Worst Concavity">
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Concave Points</label>
+                    <input type="decimal" name="concave_points_worst" class="form-control" id="concave_points_worst" placeholder="Enter the Worst Concave Points">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Symmetry</label>
+                    <input type="decimal" name="symmetry_worst" class="form-control" id="symmetry_worst" placeholder="Enter the Worst Symmetry">     
+                </div>
+                <div class="mb-3">
+                    <label for="id" class="form-label">Worst Fractal Dimension</label>
+                    <input type="decimal" name="fractal_dimension_worst" class="form-control" id="fractal_dimension_worst" placeholder="Enter the Worst Fractal Dimension">     
+                </div>                
+
+                <div class="mb-3">
+                    <button type="submit" class="btn btn-primary"> Get The Result!</button>
+                </div>
+            </form>
+        </div>
+        <scipt src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></scipt>
+    </body>
+</html>
